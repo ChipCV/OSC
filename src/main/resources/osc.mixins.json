@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "dev.osc.mixin",
-  "compatibilityLevel": "JAVA_25",
-  "mixins": ["SlotMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
