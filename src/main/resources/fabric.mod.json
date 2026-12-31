@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "osc",
+  "version": "${version}",
+  "name": "OSC Essentials",
+  "description": "Orbital strike rods plus server essentials for scripted content.",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.osc.OscMod"] },
+  "mixins": ["osc.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
