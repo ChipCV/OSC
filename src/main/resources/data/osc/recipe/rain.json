@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:nether_star",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": "Rain",
+      "minecraft:custom_data": {
+        "osc": "rain"
+      },
+      "minecraft:damage": 63
+    }
+  }
+}

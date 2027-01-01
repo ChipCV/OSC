@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:nether_star",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": "Wither Cannon",
+      "minecraft:custom_data": {
+        "osc": "wither"
+      },
+      "minecraft:damage": 63
+    }
+  }
+}

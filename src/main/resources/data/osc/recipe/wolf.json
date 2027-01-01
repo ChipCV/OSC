@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:nether_star",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": "Wolf Shot",
+      "minecraft:custom_data": {
+        "osc": "wolf"
+      },
+      "minecraft:damage": 63
+    }
+  }
+}
